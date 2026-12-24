@@ -1,0 +1,5 @@
+Build a fresh deterministic paper-trading bot for the make.fun Clean
+Pump.fun 6H Paper Trading Benchmark (Dec 24): verify the bounty is free and
+open in its kit, write original strategy code from scratch, test it with the
+kit's local grader on the dev window, and commit locally with README badges,
+prompt file, and MIT license. No upload or submission in this session.
